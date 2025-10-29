@@ -1,0 +1,162 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+    background: #e8e8ef;
+}
+
+.phv_header {
+    background: #000;
+    padding: 5px 0;
+}
+
+.phv_nav ul {
+    list-style: none;
+    display: flex;
+    justify-content: flex-end;
+    padding-right: 40px;
+}
+
+.phv_nav li {
+    border-left: 1px solid #555;
+}
+
+.phv_nav a {
+    color: white;
+    text-decoration: none;
+    padding: 10px 15px;
+    display: block;
+    font-size: 14px;
+}
+
+.phv_nav a:hover {
+    background: #007bff;
+}
+
+.phv_banner {
+    position: relative;
+    background: #fff;
+    width: 900px;
+    margin: 20px auto 0;
+    border-bottom: 4px solid white;
+    height: 300px;
+}
+
+.phv_banner-img {
+    width: 100%;
+    display: block;
+    
+}
+
+
+.phv_compatibility {
+    float: right;
+    background: #fff;
+    padding: 5px 10px;
+    font-size: 14px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.phv_compatibility img {
+    width: 32px;
+    height: 32px;
+    object-fit: contain;
+}
+.phv_form-title{
+    text-align: center;
+}
+.phv_form {
+    width: 900px;
+    margin: 30px auto;
+    padding: 30px 40px;
+}
+
+.phv_form label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: bold;
+    color: #333;
+    text-align: left;
+}
+
+.phv_form input,
+.phv_form select {
+    width: 100%;
+    padding: 10px 12px;
+    margin-bottom: 15px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 14px;
+    outline: none;
+}
+
+.phv_form input:focus,
+.phv_form select:focus {
+    border-color: #007bff;
+    box-shadow: 0 0 4px rgba(0, 123, 255, 0.3);
+}
+
+.phv_row {
+    display: flex;
+    gap: 15px;
+}
+
+.phv_row .phv_col {
+    flex: 1;
+}
+
+.phv_check {
+    display: inline-flex;      
+    align-items: center;       
+    gap: 6px;                   
+    margin: 10px 0 20px 0;
+    text-align: left;
+}
+
+.phv_check input[type="checkbox"] {
+    width: 16px;
+    height: 16px;
+    cursor: pointer;
+}
+
+.phv_check label {
+    display: inline;
+    margin: 0;
+    cursor: pointer;
+}
+
+.phv_btn {
+    background-color: #007bff;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 6px;
+    font-size: 15px;
+    cursor: pointer;
+}
+
+.phv_btn:hover {
+    background-color: #0056b3;
+}
+
+.phv_footer {
+    text-align: center;
+    margin-top: 40px;
+    font-size: 13px;
+    color: #555;
+}
+
+.phv_footer a {
+    color: #007bff;
+    text-decoration: none;
+}
+
+.phv_footer a:hover {
+    text-decoration: underline;
+}
